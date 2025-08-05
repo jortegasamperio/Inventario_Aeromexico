@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+jaydebeapi
+jpype1
+loguru
+pydantic
+pytest
